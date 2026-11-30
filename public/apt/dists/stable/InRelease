@@ -5,8 +5,8 @@ Origin: Termi
 Label: Termi approved ARM64 packages
 Suite: stable
 Codename: stable
-Date: Mon, 23 Nov 2026 14:44:42 +0000
-Valid-Until: Thu, 07 Jan 2027 14:44:42 +0000
+Date: Mon, 30 Nov 2026 15:34:00 +0000
+Valid-Until: Thu, 14 Jan 2027 15:34:00 +0000
 Architectures: aarch64
 Components: main
 Acquire-By-Hash: yes
@@ -18,8 +18,8 @@ SHA256:
  42a7c96ca54418ec9e835b8d666f1e92088b1d286c039409b0da6d9e030842ab 31163 main/binary-aarch64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQhCsuDJ09g8k0+Pz4DVnI2gpKrYgUCawRRWgAKCRADVnI2gpKr
-YqcGAQC9zD69rBQqwctctqCYRch25aYPnksfUU6Y7F2/RhYSygD/TRLGLfYZEywk
-mjpRwxMYoBv88eg5moGomZs8J0tl1A0=
-=6+IZ
+iHUEARYKAB0WIQQhCsuDJ09g8k0+Pz4DVnI2gpKrYgUCaw2XaAAKCRADVnI2gpKr
+YhVkAQDWBbKSI1ZG//Q7xCiqpQ0OBbLGT+dEXtplryEsi4GkSAEAjhbHqoGSF3kJ
+J3Ef+uSYDjUGRG8P+41y83bjT+w8SA4=
+=SK2s
 -----END PGP SIGNATURE-----
